@@ -52,7 +52,7 @@ export default function RegisterPage() {
 
   const isNonEhs = registerForm.registrationCategory === "Non EHS Attendee";
   const requiresPayment = isNonEhs && registerForm.codeChoice === "no-code";
-  const amount = 250;
+  const amount = 500;
 
   React.useEffect(() => {
     const syncAuthState = () => {

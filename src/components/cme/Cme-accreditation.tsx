@@ -66,7 +66,7 @@ export default function CmeAccreditationComponent() {
             }}
             className={literata.className}
           >
-            CME Accreditation is in Progress
+            CME Accreditation
           </Typography>
 
           <Box sx={{ height: 6, bgcolor: "#cbbfda", my: 1.2 }} />
@@ -77,7 +77,7 @@ export default function CmeAccreditationComponent() {
           mt={5}
         >
           {/* <CmeSeal /> */}
-            <img src={"https://res.cloudinary.com/medcon-dam/image/upload/v1773726216/ehs-ckm-2026/Frontend/cme_lemu6m.png"} width={250}/>
+            <img src={"https://res.cloudinary.com/medcon-dam/image/upload/v1777631567/ehs-ckm-2026/Frontend/CME_accredited_2x_r2tmu2.png"} width={250}/>
           <Box sx={{ flex: 1, pt: { xs: 0, md: 3 }  }}>
             <Typography
               sx={{

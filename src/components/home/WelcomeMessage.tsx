@@ -19,7 +19,7 @@ function ProfileCard({
     <Box
       sx={{
         width: "100%",
-        maxWidth: 590,
+        maxWidth: 280,
       }}
     >
       <Box
@@ -32,8 +32,8 @@ function ProfileCard({
           textAlign: "center",
           boxShadow: "0 6px 18px rgba(0,0,0,0.06)",
           position: "relative",
-          minHeight: 255,
-          mt: 5,
+          minHeight: 155,
+          mt: 4,
         }}
       >
         <Box
@@ -53,11 +53,11 @@ function ProfileCard({
           }}
         />
 
-        <Box sx={{ pt: 19 }}>
+        <Box sx={{ pt: 10}}>
           <Typography
             sx={{
               fontWeight: 400,
-              fontSize: { xs: 18, md: 19 },
+              fontSize: { xs: 16, md: 17 },
               color: "#2F2F2F",
               lineHeight: 1.2,
             }}
@@ -68,7 +68,7 @@ function ProfileCard({
           <Typography
             sx={{
               fontWeight: 700,
-              fontSize: 12,
+              fontSize: 10,
               color: "#315A7B",
               lineHeight: 1.5,
               mt: 0.5,
@@ -123,7 +123,7 @@ export default function WelcomeMessage() {
                 sx={{
                   color: "#4A4A4A",
                   lineHeight: 1.75,
-                  fontSize: { xs: 16, md: 15 },
+                  fontSize: { xs: 16, md: 16 },
                   textAlign: "left",
                   maxWidth: 590,
                 }}
@@ -169,14 +169,22 @@ export default function WelcomeMessage() {
                 width: { xs: "100%", sm: 320, md: 400 },
                 flexShrink: 0,
                 alignItems: "center",
-                mt: { xs: 2, },
+                // mt: { xs: 2, },
               }}
             >
               <ProfileCard
+                image="https://res.cloudinary.com/medcon-dam/image/upload/v1777631882/ehs-ckm-2026/Frontend/Essam_ompb9q.png"
+                name="Dr. Essam AlZarooni"
+                role="Executive Director Of Clinical Services Sector Emirates Health Services"
+                imageWidth={135}
+                imageTop={-58}
+              />
+
+              <ProfileCard
                 image="https://res.cloudinary.com/medcon-dam/image/upload/q_auto/f_auto/v1776249349/ehs-ckm-2026/Frontend/Group_457_gjccnv.png"
-                name="Dr. Wedad Mohammed Al Fard"
+                name="Ms. Wedad Mohammed Al Fard"
                 role="Director of Dibba Hospital"
-                imageWidth={195}
+                imageWidth={135}
                 imageTop={-58}
               />
 
@@ -184,7 +192,7 @@ export default function WelcomeMessage() {
                 image="https://res.cloudinary.com/medcon-dam/image/upload/v1773726216/ehs-ckm-2026/Frontend/chairperson_fg0wif.png"
                 name="Dr. Muhamed Al Rohani, MD"
                 role="Conference Chairperson"
-                imageWidth={215}
+                imageWidth={135}
                 imageTop={-58}
               />
             </Stack>

@@ -31,6 +31,16 @@ const sponsors = [
     logo: "https://res.cloudinary.com/medcon-dam/image/upload/q_auto/f_auto/v1776249895/ehs-ckm-2026/Frontend/sponsors/NOVO_logo_blue_y8jnkm.png",
     width: 95,
   },
+  {
+    name: "AstraZeneca",
+    logo: "https://res.cloudinary.com/medcon-dam/image/upload/v1777619272/ehs-ckm-2026/Frontend/sponsors/AZN_BIG_phchpn.png",
+    width: 200,
+  },
+  {
+    name: "Merck",
+    logo: "https://res.cloudinary.com/medcon-dam/image/upload/v1777619785/ehs-ckm-2026/Frontend/sponsors/merck_new_m5iruf.png",
+    width: 150,
+  },
 ];
 
 const scroll = keyframes`

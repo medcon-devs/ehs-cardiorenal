@@ -5,15 +5,14 @@ import { literata } from "@/lib/fonts";
 const items = [
   "Internal Medicine Specialists",
   "Nephrologists",
+  "Endocrinologist",
   "Cardiologists",
   "Emergency Physicians",
   "General Practitioners",
-  "Healthcare Professionals",
   "Researchers and Academics",
-  "Representatives from Medical Societies and Associations",
+  "Representatives from Medical Societies",
   "Internal Medicine Trainees",
   "Medical and Surgical Residents and Fellows",
-  "Medical Device and Technology Companies",
 ];
 
 

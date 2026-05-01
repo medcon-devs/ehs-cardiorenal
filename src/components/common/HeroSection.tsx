@@ -76,7 +76,7 @@ export default function HeroSection() {
     }}
   >
     <source
-      src="https://res.cloudinary.com/medcon-dam/video/upload/q_auto/f_auto/v1776432103/ehs-ckm-2026/Frontend/5th_EHS_Banner_1.4_i2wqtk.mp4"
+      src="https://res.cloudinary.com/medcon-dam/video/upload/v1777632844/ehs-ckm-2026/Frontend/5th_EHS_Banner_1.5_uxxh68.mp4"
       type="video/mp4"
     />
   </Box>
